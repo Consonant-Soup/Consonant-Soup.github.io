@@ -128,42 +128,44 @@ We are interested to hear your experience using Study Spottah! If you have any i
 
 ### Folder Structure
 
+```
 src/
   app/
-    page.tsx / page.module.css      Study Spottah homepage
-    layout.tsx / providers.tsx       App shell and auth/session providers
-    globals.css                      Global styles
-    not-found.tsx / not-authorized/  404 and access-denied pages
-    auth/{signin,signup,signout,change-password}/   Login, signup, sign-out, password change
-    schedule/                        Login-protected scheduling (page, calendar, server actions)
+    page.tsx / page.module.css                        Study Spottah homepage
+    layout.tsx / providers.tsx                        App shell and auth/session providers
+    globals.css                                       Global styles
+    not-found.tsx / not-authorized/                   404 and access-denied pages
+    auth/{signin,signup,signout,change-password}/     Login, signup, sign-out, password change
+    schedule/                                         Login-protected scheduling (page, calendar, server actions)
     spots/
-      study-spot-overview/           Browse all study spots (list + details)
-      [slug]/                        Spot detail page with comments/discussion
-      new/                           Report a new spot
-      preview/                       Spot preview
-    profile/                         Login-protected user profile
-    admin/                           Admin spot management
-    add/ , edit/[id]/                Add / edit item forms
+      study-spot-overview/                            Browse all study spots (list + details)
+      [slug]/                                         Spot detail page with comments/discussion
+      new/                                            Report a new spot
+      preview/                                        Spot preview
+    profile/                                          Login-protected user profile
+    admin/                                            Admin spot management
+    add/ , edit/[id]/                                 Add / edit item forms
     api/
-      auth/[...nextauth]/route.ts    NextAuth handler
-      cron/meeting-reminders/route.ts  Meeting reminder cron endpoint
-      transit/{stops,thebus}/route.ts  Transit stops + TheBus adapter (server)
+      auth/[...nextauth]/route.ts                     NextAuth handler
+      cron/meeting-reminders/route.ts                 Meeting reminder cron endpoint
+      transit/{stops,thebus}/route.ts                 Transit stops + TheBus adapter (server)
   components/
-    Navbar.tsx / Navbar.module.css   Navbar + scoped styling
-    Footer.tsx                       Shared footer
+    Navbar.tsx / Navbar.module.css                    Navbar + scoped styling
+    Footer.tsx                                        Shared footer
     LoadingSpinner.tsx , FeatureStubPage.tsx
-    Spot*.tsx                        Spot card, list, map, panel, profile, admin, view toggle/context
-    spots/                           Spots section, toolbar, study-spots list/map, data + helpers
-    Schedule*.tsx                    Calendar, invite form, invites panel
+    Spot*.tsx                                         Spot card, list, map, panel, profile, admin, view toggle/context
+    spots/                                            Spots section, toolbar, study-spots list/map, data + helpers
+    Schedule*.tsx                                     Calendar, invite form, invites panel
     AddSpotForm / AddProfileForm / Add|Edit|Stuff forms
-    transit/                         TransitPage, TransitMap, StopSign, Transit.module.css
+    transit/                                          TransitPage, TransitMap, StopSign, Transit.module.css
   lib/
     auth.ts , authOptions.ts , page-protection.ts , prisma.ts
     dbActions.ts , validationSchemas.ts , profile-queries.ts , spot-comments.ts , seedFirstFloorSpot.ts
     transit/{arrivals,data,geo,hea,officialStops,schedule,shuttle,types}.ts
   proxy.ts , seed.ts
-prisma/                             Schema, seed, and migrations (through spot comments)
-.env.example / .env.local.example / sample.env   Environment templates
+prisma/                                               Schema, seed, and migrations (through spot comments)
+.env.example / .env.local.example / sample.env        Environment templates
+```
 
 ### Run locally
 
