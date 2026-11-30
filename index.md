@@ -4,6 +4,8 @@ layout: default
 
 # Study Spottah
 
+[![ci](https://github.com/Consonant-Soup/Study-spottah/actions/workflows/ci.yml/badge.svg)](https://github.com/Consonant-Soup/Study-spottah/actions/workflows/ci.yml)
+
 ## Table of contents
 
 * [Overview](#overview)
