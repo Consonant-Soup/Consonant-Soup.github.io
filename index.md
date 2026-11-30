@@ -124,6 +124,70 @@ There will also be a page that shows the soonest incoming and outgoing transit o
 
 We are interested to hear your experience using Study Spottah! If you have any issues using the app please let up know.  
 
+## Developer Guide
+
+### Folder Structure
+
+src/
+  app/
+    page.tsx / page.module.css      Study Spottah homepage
+    layout.tsx / providers.tsx       App shell and auth/session providers
+    globals.css                      Global styles
+    not-found.tsx / not-authorized/  404 and access-denied pages
+    auth/{signin,signup,signout,change-password}/   Login, signup, sign-out, password change
+    schedule/                        Login-protected scheduling (page, calendar, server actions)
+    spots/
+      study-spot-overview/           Browse all study spots (list + details)
+      [slug]/                        Spot detail page with comments/discussion
+      new/                           Report a new spot
+      preview/                       Spot preview
+    profile/                         Login-protected user profile
+    admin/                           Admin spot management
+    add/ , edit/[id]/                Add / edit item forms
+    api/
+      auth/[...nextauth]/route.ts    NextAuth handler
+      cron/meeting-reminders/route.ts  Meeting reminder cron endpoint
+      transit/{stops,thebus}/route.ts  Transit stops + TheBus adapter (server)
+  components/
+    Navbar.tsx / Navbar.module.css   Navbar + scoped styling
+    Footer.tsx                       Shared footer
+    LoadingSpinner.tsx , FeatureStubPage.tsx
+    Spot*.tsx                        Spot card, list, map, panel, profile, admin, view toggle/context
+    spots/                           Spots section, toolbar, study-spots list/map, data + helpers
+    Schedule*.tsx                    Calendar, invite form, invites panel
+    AddSpotForm / AddProfileForm / Add|Edit|Stuff forms
+    transit/                         TransitPage, TransitMap, StopSign, Transit.module.css
+  lib/
+    auth.ts , authOptions.ts , page-protection.ts , prisma.ts
+    dbActions.ts , validationSchemas.ts , profile-queries.ts , spot-comments.ts , seedFirstFloorSpot.ts
+    transit/{arrivals,data,geo,hea,officialStops,schedule,shuttle,types}.ts
+  proxy.ts , seed.ts
+prisma/                             Schema, seed, and migrations (through spot comments)
+.env.example / .env.local.example / sample.env   Environment templates
+
+### Run locally
+
+1. Install Node.js and PostgreSQL. Extract this ZIP into a *new* folder to test first; don't overwrite your team repository until you've reviewed the diffs.
+2. Copy `.env.example` to `.env` and replace `YOUR_PASSWORD` with the actual password for a **local PostgreSQL** user. Ensure the `study_spottah` database exists, or point `DATABASE_URL` to your existing database.
+3. Generate a fresh auth secret with `npx auth secret` or `openssl rand -base64 32`, and put it in `AUTH_SECRET` in `.env`. Do **not** copy real secrets into GitHub.
+4. If you prefer, copy `.env.local.example` to `.env.local` for the transit flags (not required when defaults are used).
+
+```powershell
+npm install
+npx prisma generate
+npx prisma migrate dev
+npm run seed
+npm run dev
+```
+
+Visit `http://localhost:3000` for the original Study Spottah home, and `http://localhost:3000/transit` for the integrated route. After database seeding, the original issue-1 sample accounts are documented in `config/settings.development.json`; default seed password is `changeme` in the supplied template. For local-only use, do not use that password in production.
+
+### Verify navbar by session state
+
+- **Signed out:** Home, Transit, and Login should appear. Schedule a study session, Create/report a new spot, and Profile should not be visible in the navbar.
+- **Signed in:** Home, Schedule a study session, Transit, Create/report a new spot, and Profile should appear; Login should be replaced with profile/account controls.
+- `/schedule` and `/spots/new` are protected server-side using issue-1 auth helpers; hiding a link is not the only access control.
+
 ## Development History
 
 ### Milestone 1: Mockup development
