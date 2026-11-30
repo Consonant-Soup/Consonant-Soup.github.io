@@ -199,6 +199,10 @@ In terms of effort, this Milestone took a collective effort of about 8-9 hours. 
 
 * M2 Progress Screenshots:
 
+### Milestone 3:
+* [Milestone 3](https://github.com/orgs/Consonant-Soup/projects/8/views/1)
+
+
 ## Example enhancements
 - Users without or without an account may look for locations without signing up
 - Users with an account may post notes about current study spot conditions
