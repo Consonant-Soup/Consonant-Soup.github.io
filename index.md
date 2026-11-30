@@ -85,44 +85,23 @@ Users can also toggle between a list view and a map view.
 
 ### Schedule a Study Session
 
-To schedule a study session with another user, click the list version of the map where it will show a list of study spots. 
-
-![](images/Schedule_mockup.png)
-![](images/Schedule_mockup5.png)
-
-After clicking the location of the study spot, the user will be able to pick the day, start time, and end of the study session. 
-
-![](images/Schedule_mockup2.png)
-
-After entering the date and duration of the study session, they can invite other users to study with.
-
-![](images/Schedule_mockup3.png)
-
-![](images/Schedule_mockup4.png)
+To schedule a study session with another user, click the list version of the map where it will show a list of study spots. After clicking the location of the study spot, the user will be able to pick the day, start time, and end of the study session. 
 
 ### Filter page and Community reports
 
 Beside the search bar is a filter where users can filter what amenities they want in a study spot. Addition to the filters, users can also see time-sensitive community reports for each location. 
 
-![](images/Filter_mockup.png)
-
 ### Study Spot profile and Review
 
 Each study spot has a profile where users can see further information about the spot. Alongside the profile, users can click on a study spot profile and leave a time-sensitive report. There will be questions asking users of current noise level, business, seating availability, etc.
-
-![](images/Create_reportNewSpot.png)
 
 ### Transit
 
 There will also be a page that shows the soonest incoming and outgoing transit options. These will be set routes from TheBus that pass through UH Manoa's Campus, as well as The Rainbow Shuttle, which offers transit through campus only. 
 
-![](images/Transit_mockup1.png)
-
-![](images/Transit_mockup2.png)
-
 ## Community Feedback
 
-We are interested to hear your experience using Study Spottah! If you have any issues using the app please let up know.  
+We are interested to hear your experience using Study Spottah! If you have any issues using the app, please let up know.  
 
 ## Developer Guide
 
@@ -192,20 +171,86 @@ Visit `http://localhost:3000` for the original Study Spottah home, and `http://l
 
 ## Development History
 
+### Milestone 3:
+* [Milestone 3](https://github.com/orgs/Consonant-Soup/projects/8/views/1)
+
+### Milestone 2: December 1, 2026
+* [Milestone 2](https://github.com/orgs/Consonant-Soup/projects/6)
+
+* M2 Progress Screenshots:
+- Prisma Studio, showing all the created databases
+![](images/prisma_studio.png)
+
+- Updated Transit w/Da Bus API
+![](images/updated_transit_1.png)
+![](images/updated_transit_2.png)
+![](images/updated_transit_3.png)
+
+- Added Admin Dashboard
+![](images/admin_dashboard_1.png)
+![](images/admin_dashboard_2.png)
+![](images/admin_dashboard_3.png)
+
+- Added New Study Spots (linked w/database)
+![](images/updated_home_page_spots.png)
+
 ### Milestone 1: Mockup development
 * [Milestone 1](https://github.com/orgs/Consonant-Soup/projects/5)
 In terms of effort, this Milestone took a collective effort of about 8-9 hours. We met three times, twice outside of class. And we each spent about an hour or two mocking up our respective pages.
 
-### Milestone 2: 
-* [Milestone 2](https://github.com/orgs/Consonant-Soup/projects/6)
+### M1 Progress Screenshots:
 
-* M2 Progress Screenshots:
+* Landing Page
 
-### Milestone 3:
-* [Milestone 3](https://github.com/orgs/Consonant-Soup/projects/8/views/1)
+![](images/Landing_mockup1.png)
+
+![](images/Landing_mockup2.png)
+
+* Sign in and sign up
+
+![](images/signin_mockup.png)
+
+* User Home page
+
+![](images/Landing_mockup1.png)
+
+![](images/Landing_mockup2.png)
+
+Users can also toggle between a list view and a map view.
+
+![](images/Landing_listVer.png)
+
+* Schedule a Study Session
+
+![](images/Schedule_mockup.png)
+![](images/Schedule_mockup5.png)
+
+After clicking the location of the study spot, the user will be able to pick the day, start time, and end of the study session. 
+
+![](images/Schedule_mockup2.png)
+
+After entering the date and duration of the study session, they can invite other users to study with.
+
+![](images/Schedule_mockup3.png)
+
+![](images/Schedule_mockup4.png)
+
+* Filter page and Community reports
+
+![](images/Filter_mockup.png)
+
+* Study Spot profile and Review
+
+![](images/Create_reportNewSpot.png)
+
+* Transit
+
+![](images/Transit_mockup1.png)
+
+![](images/Transit_mockup2.png)
 
 
-## Example enhancements
+## Future enhancements
 - Users without or without an account may look for locations without signing up
 - Users with an account may post notes about current study spot conditions
 - Users with an account may upvote/downvote notes
