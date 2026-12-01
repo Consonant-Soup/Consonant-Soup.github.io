@@ -174,7 +174,7 @@ Visit `http://localhost:3000` for the original Study Spottah home, and `http://l
 ## Development History
 
 ### Milestone 3:
-* [Github Page of Milestone 3](https://github.com/orgs/Consonant-Soup/projects/8/views/1)
+* [Github Page of Milestone 3](https://github.com/orgs/Consonant-Soup/projects/8)
 
 ### Milestone 2: December 1, 2026
 * [Github Page of Milestone 2](https://github.com/orgs/Consonant-Soup/projects/6)
@@ -197,6 +197,10 @@ M2 Progress Screenshots:
 ![](images/updated_home_page_spots.png)
 
 - Updated Scheduling to Invite Users
+![](images/updated_scheduling.png)
+
+- Added Playwright Tests
+![](images/test_cases.png)
 
 
 ### Milestone 1: Mockup development
