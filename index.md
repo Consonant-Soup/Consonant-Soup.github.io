@@ -172,12 +172,12 @@ Visit `http://localhost:3000` for the original Study Spottah home, and `http://l
 ## Development History
 
 ### Milestone 3:
-* [Milestone 3](https://github.com/orgs/Consonant-Soup/projects/8/views/1)
+* [Github Page of Milestone 3](https://github.com/orgs/Consonant-Soup/projects/8/views/1)
 
 ### Milestone 2: December 1, 2026
-* [Milestone 2](https://github.com/orgs/Consonant-Soup/projects/6)
+* [Github Page of Milestone 2](https://github.com/orgs/Consonant-Soup/projects/6)
 
-* M2 Progress Screenshots:
+M2 Progress Screenshots:
 - Prisma Studio, showing all the created databases
 ![](images/prisma_studio.png)
 
@@ -193,6 +193,9 @@ Visit `http://localhost:3000` for the original Study Spottah home, and `http://l
 
 - Added New Study Spots (linked w/database)
 ![](images/updated_home_page_spots.png)
+
+- Updated Scheduling to Invite Users
+
 
 ### Milestone 1: Mockup development
 * [Milestone 1](https://github.com/orgs/Consonant-Soup/projects/5)
