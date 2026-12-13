@@ -96,7 +96,7 @@ To browse study spots, users can use the map or the list version to view study s
 
 ### Transit
 
-To help you reach your study spot, a transit page are available in the navbar. Here, the map displays The Bus and Rainbow Shuttle schedus. 
+To help you reach your study spot, a transit page are available in the navbar. Here, the map displays The Bus and Rainbow Shuttle schedules. 
 
 ![](images/Transit.png)
 
