@@ -64,7 +64,7 @@ The landing page is first presented to the users when they visit the study spott
 
 ![](images/Landing_mockup1.png)
 
-![](images/Landing_page.png)
+![](images/Landing_page2.png)
 
 ### Sign in and Sign up
 
@@ -89,7 +89,7 @@ To browse study spots, users can use the map or the list version to view study s
 
 - Map
 
-![](images/Landing_page.png)
+![](images/Landing_page2.png)
 
 - List
 
