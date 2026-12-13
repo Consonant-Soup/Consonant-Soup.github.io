@@ -19,6 +19,7 @@ layout: default
 * [Development History](#development-history)
 * [Example enhancements](#example-enhancements)
 * [Team](#team)
+* [Study Spottah Effort Report](#study-spottah-effort-report)
 
 ## Overview
 
@@ -142,6 +143,8 @@ Users may find details in the study spot profile to be innacurate, so to request
 #### Website Feedback
 - Website design is nice and clean. 
 - UI is intuitive.
+- Very nice design easy to use.
+- I like the easy to understand details of the interactive map.
 
 #### Improvement Suggestion
 - A button that recenters the map around Manoa Campus.
@@ -152,6 +155,8 @@ Users may find details in the study spot profile to be innacurate, so to request
 - Allow public viewing of scheduled study sessions (provided the user who created it sets it to be a public one. Like a toggle when creating the session).
 - Text is a bit small for some parts of the site, like the Study Spot list and the stop details on the Transit page.
 - There's no space in "Don't have an account?Sign up" and "Already have an account?Sign in". This bothers me greatly.
+- Need to put more Bus Schedules.
+- Add a page where users can see who sent them an invitation.
 
 #### Suggested Future Feature
 - Have an update for other traffic.
@@ -339,3 +344,7 @@ After entering the date and duration of the study session, they can invite other
 ## Team
 
 Study Spottah is designed, implemented, and maintained by Mija Wheeler, Tishya Chhabra, Brian Yao, Trynt Gregory, and Lourine Lalican.
+
+## Study Spottah Effort Report
+
+[Spreadsheet](https://docs.google.com/spreadsheets/d/1JrOVbd8xWAheEa233Ai8s_pkIVJ4QQMODUhwIOehrz0/edit?gid=464805338#gid=464805338)
