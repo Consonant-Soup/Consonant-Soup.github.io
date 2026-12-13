@@ -22,24 +22,26 @@ layout: default
 
 ## Overview
 
-Finding study spots on campus outside of the library can be hard, especially if you are looking for a specific vibe or certain amenities. Study Spottah is an application that will allow UHM students to ground source a list of “hidden gem” study spots and classify them by amenities and other descriptive labels. Users will be able to view and filter the table of different study spots and they could potentially propose new study spots or leave comments about the quality of the study. Some of these descriptive labels for a study spot include: 
-- Location
-- AC or not
-- Food allowed or not
-- Microwave
-- Chargers
-- Windows
-- Group study allowed
+Finding study spots on campus outside of the library can be hard, especially if you are looking for a specific vibe or certain amenities. Study Spottah is an application that will allow UHM students to ground source a list of “hidden gem” study spots and classify them by amenities and other descriptive labels. Users will be able to view and filter the table of different study spots, and they could potentially propose new study spots or leave comments about the quality of the study. Some of these descriptive labels for a study spot include:
 
-There will also be a place for students to communicate about the current conditions of study spots around campus, which students can can upvote or downvote based on accuracy. Students may leave notes such as 
-- Loudness levels
-- Traffic (busy or not)
-- Available seating
-- Quiet Level (scale 1-5)
+* Location
+* AC or not
+* Food allowed or not
+* Microwave
+* Chargers
+* Windows
+* Group study allowed
 
-These will be cleared at the end of every day. 
+There will also be a place for students to communicate about the current conditions of study spots around campus, which students can upvote or downvote based on accuracy. Students may leave notes such as
 
-Finally, we will also have a page with TheBus and The Rainbow Shuttle arrivals on campus for students to quickly check in one spot how to get and from campus.
+* Loudness levels
+* Traffic (busy or not)
+* Available seating
+* Quiet Level (scale 1-5)
+
+These will be cleared at the end of every day.
+
+Finally, we will also have a page with TheBus and The Rainbow Shuttle arrivals on campus for students to quickly check in one spot how to get to and from campus.
 
 ## Link to Github Organization and repositories
 * [Github organization (consonant soup)](https://consonant-soup.github.io/)
@@ -57,53 +59,105 @@ This section provides a walkthrough of the Study Spottah interface and its capab
 
 ### Landing Page
 
-The landing page is first presented to the users when they visit the study spottah website. Here, users can see our mission, list of study spots around campus, and a quick summary of what study spottah offers. They can also view a list of incoming transit around the UH Manoa Campus, which are TheBus and the Rainbow Shuttle. 
+The landing page is first presented to the users when they visit the study spottah website. Here, users can see our mission, a list of study spots around campus, and a quick summary of what study spottah offers. They can also view a list of incoming transit around the UH Manoa Campus, which includes TheBus and the Rainbow Shuttle. 
 
 ![](images/Landing_mockup1.png)
 
-![](images/Landing_mockup2.png)
+![](images/Landing_page.png)
 
-### Sign in and sign up
+### Sign in and Sign up
 
-To use study spottah advanced functionality like posting notes, downvoting and upvoting other users notes, and leaving feedback to study spots, users may click on the "sign in" button on the top right corner of the landing page. 
+To use Study Spottah's advanced functionality like posting notes, downvoting and upvoting other users' notes, and leaving feedback on study spots, and scheduling a study session, users may click on the "sign in" button in the top right corner of the landing page. 
 
-In the sign in page, an email address and password is required. 
+On the sign-in page, an email address and password are required. 
 
-If you don't already have an account, press the "sign up" at the bottom of the sign in page. Alongside an email address and password, it will also ask users to fill out a display name for their profile. 
+If you don't already have an account, press "sign up" at the bottom of the sign-in page. Upon signing up, the users will be redirected directly to the profile page to make a profile.  
 
 ![](images/signin_mockup.png)
 
 ### User Home page
 
-Once users are signed in, additional functionality accessible in the navbar will become available. Users can schedule a study session and be able to report a new spot.
+Once users are signed in, additional functionality will become accessible in the navbar. Some functionality includes:
+- Scheduling a study session and invite other users.
+- Report a new spot.
+- Report changes to a spot profile.
 
 ![](images/Landing_mockup1.png)
 
-![](images/Landing_mockup2.png)
+To browse study spots, users can use the map or the list version to view study spot profiles. To make it easier for users to find the perfect study spot, users can use the filters, and only study spots with certain amenities will be displayed.
 
-Users can also toggle between a list view and a map view.
+- Map
 
-![](images/Landing_listVer.png)
+![](images/Landing_page.png)
 
-### Schedule a Study Session
+- List
 
-To schedule a study session with another user, click the list version of the map where it will show a list of study spots. After clicking the location of the study spot, the user will be able to pick the day, start time, and end of the study session. 
-
-### Filter page and Community reports
-
-Beside the search bar is a filter where users can filter what amenities they want in a study spot. Addition to the filters, users can also see time-sensitive community reports for each location. 
-
-### Study Spot profile and Review
-
-Each study spot has a profile where users can see further information about the spot. Alongside the profile, users can click on a study spot profile and leave a time-sensitive report. There will be questions asking users of current noise level, business, seating availability, etc.
+![](images/M3_List.png)
 
 ### Transit
 
-There will also be a page that shows the soonest incoming and outgoing transit options. These will be set routes from TheBus that pass through UH Manoa's Campus, as well as The Rainbow Shuttle, which offers transit through campus only. 
+To help you reach your study spot, a transit page are available in the navbar. Here, the map displays The Bus and Rainbow Shuttle schedus. 
+
+![](images/Transit.png)
+
+### Scheduling a Study Session
+
+To schedule a study session with another user or by yourself, click the Schedule page on the navbar. Choose either map or list to display the avilable spots. Click the location of the study spot and click "Schedule here".
+
+![](images/Schedule_page.png)
+
+Pick a date and time for your study session. Note that sessions cannot be scheduled on the same day. 
+
+![](images/Schedule_addDate.png)
+
+Users can schedule a study session by themselves or invite another user. A study session can also be made public, allowing all users to join a study session.
+
+![](images/Schedule_inviteUsers.png)
+
+### Live Study Spot Reports and Review
+
+At the bottom of each study spot profile, there is a comment section. Users can use this comment section to let others know about current condition of the spot, their thoughts about the location, or any other things users want others to know. Users can also upvote or downvote a spot.
+
+![](images/Comments.png)
+
+### Reporting a New Study Spot and Requesting Edits to a Study Spot Profile
+
+#### Reporting a new study spot
+
+If a user finds a study spot around campus and wants to share with others, they can report its location. Click "Report a Spot" in the navbar. This will redirect the users to a form. All fields with * are required, while the rest are optional. Optional fields does not have to be accurate. Once submitted, the form will be sent to admin for review.
+
+![](images/AddSpot_form.png)
+
+#### Requesting edits to a study spot profile 
+
+Users may find details in the study spot profile to be innacurate, so to request an edit to a study spot profile click "Report Changes" button at the bottom of the study spot details. This will redirect the user to an edit form, with the same fields as the add spot form. Here users can fill out all the changes needed. Once submitted, the form will be sent to admin for review.
+
+![](images/EditSpot_form.png)
+ 
 
 ## Community Feedback
 
-We are interested to hear your experience using Study Spottah! If you have any issues using the app, please let up know.  
+### Study Spottah feedback 
+
+#### Website Feedback
+- Website design is nice and clean. 
+- UI is intuitive.
+
+#### Improvement Suggestion
+- A button that recenters the map around Manoa Campus.
+- The stop signs are hovered over, it should have the stop number and stop information.
+- Add a way to view other users when on Step 2 of the "Schedule a Study Session" process. "(Step 2) It's a mandatory step, but I have no way of finding any other users to invite and move on".
+- Allow users to schedule a study session without inviting anyone (i.e., make Step 2 optional). 
+- When adding a spot, the website should highlight what required details the user is missing and display some kind of error message instead of just moving you back to the top of the page.
+- Allow public viewing of scheduled study sessions (provided the user who created it sets it to be a public one. Like a toggle when creating the session).
+- Text is a bit small for some parts of the site, like the Study Spot list and the stop details on the Transit page.
+- There's no space in "Don't have an account?Sign up" and "Already have an account?Sign in". This bothers me greatly.
+
+#### Suggested Future Feature
+- Have an update for other traffic.
+
+### Any other feedback? 
+We are interested to hear your experience using Study Spottah! If you have any issues using the app, please let us know. You can reach us here: [Forms](https://docs.google.com/forms/d/e/1FAIpQLSenp7E5Y5b9KrcjjkEV6bqSgGK-z3fcL2y7GHnJN2wzRxbloQ/viewform?usp=publish-editor)
 
 ## Developer Guide
 
@@ -176,6 +230,25 @@ Visit `http://localhost:3000` for the original Study Spottah home, and `http://l
 ### Milestone 3:
 * [Github Page of Milestone 3](https://github.com/orgs/Consonant-Soup/projects/8)
 
+M3 Progress Screenshots: 
+- Added a functionality that allow users to request changes to study spot details.
+![](images/Request_edit.png)
+
+- Restructure the add spot form to make it easier for user to fill out and make it look cleaner.
+![](images/M3_form.png)
+
+- When scheduling, users can now select the spot from the map.
+![](images/Schedule_page.png)
+
+- Added more study spots in the list.
+![](images/M3_List.png)
+
+- Cleaned up admin dashboard and modified to integrate added spot edit request functionality.
+![](images/M3_Dashboard.png)
+
+- Added images to study spot profiles. 
+![](images/M3_SpotprofileImage.png)
+
 ### Milestone 2: December 1, 2026
 * [Github Page of Milestone 2](https://github.com/orgs/Consonant-Soup/projects/6)
 
@@ -232,7 +305,6 @@ Users can also toggle between a list view and a map view.
 * Schedule a Study Session
 
 ![](images/Schedule_mockup.png)
-![](images/Schedule_mockup5.png)
 
 After clicking the location of the study spot, the user will be able to pick the day, start time, and end of the study session. 
 
@@ -261,10 +333,7 @@ After entering the date and duration of the study session, they can invite other
 
 ## Future enhancements
 - Users without or without an account may look for locations without signing up
-- Users with an account may post notes about current study spot conditions
-- Users with an account may upvote/downvote notes
 - Users with an account may leave reviews or feedback to study spots
-- Admins may edit study spot tags, delete or upload notes and ban users
 - Users can view study spots and transit together on one map
 
 ## Team
